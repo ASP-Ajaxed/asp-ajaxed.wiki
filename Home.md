@@ -1,0 +1,1 @@
+It's my intention to get a copy of all the various articles and tutorials collected into this wiki, especially those that were created by the original project owner. I would like to make sure that the body of knowledge about this library is kept with the actual source so it's available for as long as the actual code is.
