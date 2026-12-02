@@ -1,9 +1,9 @@
-##Introduction
+## Introduction
 
 This article originally written by Michal Gabrukiewicz on 2008-08-08 at [WebDevBros](http://www.webdevbros.net/cool-way-of-creating-arrays-in-asp-vbscript-advanced/)
 
 
-##Details
+## Details
 
 It’s a small function which I will introduce today but very useful. When working recently on ajaxed I discovered that its often possible to pass an array or a primitive type as an argument to a function. Lets say you have a function `println(msg)` which prints out its argument as a line to the screen. When the argument is an array then it treats each field as a line. So it should be possible to call the function with those variations:
 
